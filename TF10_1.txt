@@ -1,0 +1,4 @@
+The flight number 1717 is postponed for 40 minute.
+Boarding will start at 5 a.m. from gate 12.
+Passenger 007 must go to terminal 3.
+Weather forecast: 25 degrees, wind 15 km/h.
